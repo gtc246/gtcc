@@ -1,0 +1,3 @@
+Photos: 1.jpg, 2.jpg, 3.jpg ... (in this folder)
+Videos (optional): video-1.mp4, video-2.mp4 ...  or add YouTube/Facebook links in js/config.js (videos: [...]).
+Popup order: videos first, then photos.

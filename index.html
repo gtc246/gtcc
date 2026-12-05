@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Govt. Titumir College English Language Club (GTCELC)</title>
+<meta name="description" content="Govt. Titumir College English Language Club. Practice speaking, listening, reading and writing with 3,000+ students.">
+<meta name="theme-color" content="#0c0f24">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Govt. Titumir College English Language Club (GTCELC)">
+<meta property="og:description" content="Make your English better than before.">
+<meta property="og:image" content="images/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header" class="site-header"></header>
+
+<main id="main">
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-wrap">
+      <div class="hero-text">
+        <p class="badge"><span class="dot"></span><span data-club="hero.badge"></span></p>
+        <h1><span data-club="hero.line1"></span><br><span class="gold" data-club="hero.line2"></span></h1>
+        <p class="hero-sub" data-club="hero.sub"></p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">Become a Member</a>
+          <a class="btn btn-outline" href="#about">Discover Us</a>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img src="images/logo.png" alt="GTCELC logo">
+        <strong data-club="short"></strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Club in numbers"><div class="container stats-grid" id="statsRow"></div></section>
+
+  <section class="partners" aria-label="Partners and sponsors">
+    <p class="partners-label">Trusted by our partners and sponsors</p>
+    <div class="marquee"><div class="marquee-track" id="partnerTrack"></div></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Discover us</p>
+        <h2>A club built to make English feel natural</h2>
+        <p class="lead" data-club="about.intro"></p></div>
+      <div class="grid-3" id="mvo"></div>
+      <div class="head center reveal" style="margin-top:90px"><h2 class="h2s">What we do</h2><p class="lead">Five areas, one habit: practice together.</p></div>
+      <div class="skills" id="skills"></div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Our journey</p>
+        <h2>The story of the club</h2>
+        <p class="lead">From a talk between two friends to a family of 3,000+ learners.</p></div>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Achievements</p>
+        <h2>Milestones we are proud of</h2>
+        <p class="lead">Tap any card to see the details.</p></div>
+    </div>
+    <div class="rows reveal" id="achRows" aria-label="Achievements"></div>
+  </section>
+
+  <!-- COMMITTEE -->
+  <section id="committee" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Committee</p>
+        <h2>The people behind GTCELC</h2>
+        <p class="lead">Executive committee, <span data-club="committeeTerm"></span>. Open a panel to meet everyone.</p></div>
+      <div class="panel-cards" id="panelCards"></div>
+      <!-- HALL OF FAME (filled from config.js > hallOfFame) -->
+      <div class="hof reveal" id="hof"></div>
+    </div>
+  </section>
+
+  <!-- MAGAZINE -->
+  <section id="magazine" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Magazine</p>
+        <h2 id="magTitle"></h2>
+        <p class="lead" id="magIntro"></p></div>
+      <div id="book" class="book-ui"></div>
+    </div>
+  </section>
+
+  <!-- WHY JOIN -->
+  <section id="why" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Why join</p>
+        <h2>What do you want to get better at?</h2>
+        <p class="lead">Pick what sounds like you. See what the club offers for it.</p></div>
+      <div class="goals reveal" id="goals"></div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Events</p>
+        <h2>Where the club comes alive</h2></div>
+      <div class="slider glass static reveal" id="slider" aria-roledescription="carousel" aria-label="National festivals"></div>
+    </div>
+    <div class="carousel reveal" id="carousel" aria-label="More events"><div class="carousel-track" id="carTrack"></div></div>
+    <div class="container">
+      <div class="center"><a class="btn btn-outline" href="events.html">See all events</a></div>
+      <h3 class="sub reveal">Upcoming projects</h3>
+      <div class="upcoming" id="upcoming"></div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="section">
+    <div class="container">
+      <div class="head center reveal"><p class="eyebrow">Become a member</p>
+        <h2>Become a member</h2>
+        <p class="lead" data-club="registration.welcome"></p></div>
+      <div class="join-grid">
+        <div class="join-left reveal">
+          <ol class="steps" id="joinSteps"></ol>
+          <div class="fee glass static">
+            <small>Membership fee</small>
+            <b id="feeAmount"></b>
+            <p id="feeMethod"></p>
+            <div class="pay"><code id="payNum"></code><button class="btn btn-outline btn-sm" id="copyPay" type="button">Copy number</button></div>
+          </div>
+        </div>
+        <form class="join-form glass static reveal" id="joinForm" novalidate>
+          <div class="f-row">
+            <label>Full name<input name="name" autocomplete="name" required></label>
+            <label>College roll<input name="roll" inputmode="numeric" required></label>
+          </div>
+          <div class="f-row">
+            <label>Department<input name="department" required></label>
+            <label>Year or session<input name="session" placeholder="e.g. 2023-24" required></label>
+          </div>
+          <div class="f-row">
+            <label>Phone (WhatsApp)<input name="phone" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label>Facebook profile link<input name="facebook" type="url" placeholder="https://facebook.com/your.profile" required></label>
+          <div class="f-row">
+            <label>Payment method<select name="method" id="payMethod" required></select></label>
+            <label>Transaction ID<input name="txn" autocomplete="off" required></label>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="check"><input type="checkbox" name="agree" required> <span>I paid the fee and the details above are correct.</span></label>
+          <button class="btn btn-primary" id="joinBtn" type="submit">Submit</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

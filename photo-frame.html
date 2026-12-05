@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo frame | GTCELC</title>
+<meta name="description" content="Govt. Titumir College English Language Club. Practice speaking, listening, reading and writing with 3,000+ students.">
+<meta name="theme-color" content="#0c0f24">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Photo frame | GTCELC">
+<meta property="og:description" content="Make your English better than before.">
+<meta property="og:image" content="images/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="photo" data-title="Photo frame">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header" class="site-header"></header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container center">
+      <p class="eyebrow">Photo frame</p>
+      <h1>Wear the club on your profile</h1>
+      <p class="lead">Upload a photo, adjust it, and download your GTCELC frame.</p>
+    </div>
+  </section>
+  <section class="section tight"><div class="container frame-grid">
+    <div class="frame-stage glass"><canvas id="frameCanvas" width="1080" height="1080" aria-label="Photo frame preview"></canvas></div>
+    <div class="frame-ctrl glass">
+      <label class="upload"><input type="file" id="photoIn" accept="image/*"><span class="btn btn-primary">Choose a photo</span></label>
+      <label>Your name<input id="frameName" maxlength="32" placeholder="Your name"></label>
+      <label>Zoom<input type="range" id="zoom" min="1" max="3" step="0.01" value="1"></label>
+      <p class="hint">Drag the photo to reposition it.</p>
+      <button class="btn btn-outline" id="resetPos" type="button">Reset position</button>
+      <button class="btn btn-primary" id="dlBtn" type="button">Download PNG</button>
+      <p class="form-msg" id="frameMsg" role="status"></p>
+    </div>
+  </div></section>
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
